@@ -24,14 +24,12 @@ Feel free to check around my repos or socials.
 
 * [![Rockstar Games][Rockstar-shield]][Rockstar-url]
 QA Analyst (2 years)
-
 * [Other Work experiences](https://www.linkedin.com/in/abhinavskv/)
 
 ### Education
 
 * [![University of Roehampton][Roehampton-shield]][Roehampton-url]
 Master's Degree in Cyber Security <br>
-
 * [![Jain University JGI][Jain-shield]][Jain-url]
 Bachelors Degree in Game design and Developement
 
