@@ -26,6 +26,8 @@ Poke around my repos and feel free to reach out.
 * [![Instagram][Instagram-shield]][Instagram-url]
 
 
+
+
 # Qualifications
 
 ### Work Experience
@@ -42,11 +44,6 @@ Master's Degree in Cyber Security <br>
 
 * [![Jain University JGI][Jain-shield]][Jain-url]
 Bachelors Degree in Game design and Developement
-
-
-
-
-
 
 ## Tools
 * [![VirtualBox][VirtualBox-shield]][VirtualBox-url] 
