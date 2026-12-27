@@ -48,12 +48,25 @@ Bachelors Degree in Game design and Developement
 
 
 
+### Certifications
+* TryHackMe Pre Security (SEC0) [✅](https://github.com/AbhinavVellat/AbhinavVellat/raw/main/certificates/TryHackMe_PreSecurity_SEC0.pdf "Download certificate")
+* Anthropic: AI Fluency for Students [✅](https://github.com/AbhinavVellat/AbhinavVellat/raw/main/certificates/Anthropic_AI_Fluency.pdf "Download certificate")
+* Anthropic: Claude 101 [✅](https://github.com/AbhinavVellat/AbhinavVellat/raw/main/certificates/Anthropic_Claude_101.pdf "Download certificate")
+* Anthropic: Claude Code 101 [✅](https://github.com/AbhinavVellat/AbhinavVellat/raw/main/certificates/Anthropic_Claude_Code_101.pdf "Download certificate")
+* Anthropic: Introduction to Claude Cowork [✅](https://github.com/AbhinavVellat/AbhinavVellat/raw/main/certificates/Anthropic_Intro_to_Claude_Cowork.pdf "Download certificate")
+
+&nbsp;
+
+* CompTIA Security+ ⏳
+* TryHackMe Security Analyst Level 1 (SAL1) ⏳
+
 ## Tools
 * [![VirtualBox][VirtualBox-shield]][VirtualBox-url] 
 * [![Claude][Claude-shield]][Claude-url] 
 * [![Splunk][Splunk-shield]][Splunk-url] 
 * [![Wireshark][Wireshark-shield]][Wireshark-url] 
 * [![Linux][Linux-shield]][Linux-url]
+* [![Elastic Stack][Elastic-shield]][Elastic-url]
 
 
 
@@ -92,3 +105,5 @@ Bachelors Degree in Game design and Developement
 [VirtualBox-url]: https://www.virtualbox.org/
 [Wireshark-shield]: https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white
 [Wireshark-url]: https://www.wireshark.org/
+[Elastic-shield]: https://img.shields.io/badge/Elastic%20Stack-005571?style=for-the-badge&logo=elastic&logoColor=white
+[Elastic-url]: https://www.elastic.co/elastic-stack
