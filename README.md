@@ -29,12 +29,6 @@ Master's Degree in Cyber Security <br>
 Bachelors Degree in Game design and Developement
 
 ## Certifications
-* TryHackMe Pre Security (SEC0) [✅](https://github.com/AbhinavVellat/AbhinavVellat/raw/main/certificates/TryHackMe_PreSecurity_SEC0.pdf "Download certificate")
-* Anthropic: AI Fluency for Students [✅](https://github.com/AbhinavVellat/AbhinavVellat/raw/main/certificates/Anthropic_AI_Fluency.pdf "Download certificate")
-* Anthropic: Claude 101 [✅](https://github.com/AbhinavVellat/AbhinavVellat/raw/main/certificates/Anthropic_Claude_101.pdf "Download certificate")
-* Anthropic: Claude Code 101 [✅](https://github.com/AbhinavVellat/AbhinavVellat/raw/main/certificates/Anthropic_Claude_Code_101.pdf "Download certificate")
-* Anthropic: Introduction to Claude Cowork [✅](https://github.com/AbhinavVellat/AbhinavVellat/raw/main/certificates/Anthropic_Intro_to_Claude_Cowork.pdf "Download certificate")
-&nbsp;
 * CompTIA Security+ ⏳
 * TryHackMe Security Analyst Level 1 (SAL1) ⏳
 
