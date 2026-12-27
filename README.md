@@ -29,24 +29,15 @@ Poke around my repos and feel free to reach out.
 # Qualifications
 
 ### Work Experience
-
 * [![Rockstar Games][Rockstar-shield]][Rockstar-url]
 QA Analyst (2 years)
-
 * [Other Work experiences]()
 
 ### Education
-
 * [![University of Roehampton][Roehampton-shield]][Roehampton-url]
 Master's Degree in Cyber Security <br>
-
 * [![Jain University JGI][Jain-shield]][Jain-url]
 Bachelors Degree in Game design and Developement
-
-
-
-
-
 
 ### Certifications
 * TryHackMe Pre Security (SEC0) [✅](https://github.com/AbhinavVellat/AbhinavVellat/raw/main/certificates/TryHackMe_PreSecurity_SEC0.pdf "Download certificate")
@@ -58,7 +49,7 @@ Bachelors Degree in Game design and Developement
 * CompTIA Security+ ⏳
 * TryHackMe Security Analyst Level 1 (SAL1) ⏳
 
-## Tools
+### Tools
 * [![VirtualBox][VirtualBox-shield]][VirtualBox-url] 
 * [![Claude][Claude-shield]][Claude-url] 
 * [![Splunk][Splunk-shield]][Splunk-url] 
