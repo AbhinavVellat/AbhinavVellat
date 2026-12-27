@@ -54,9 +54,7 @@ Bachelors Degree in Game design and Developement
 * Anthropic: Claude 101 [✅](https://github.com/AbhinavVellat/AbhinavVellat/raw/main/certificates/Anthropic_Claude_101.pdf "Download certificate")
 * Anthropic: Claude Code 101 [✅](https://github.com/AbhinavVellat/AbhinavVellat/raw/main/certificates/Anthropic_Claude_Code_101.pdf "Download certificate")
 * Anthropic: Introduction to Claude Cowork [✅](https://github.com/AbhinavVellat/AbhinavVellat/raw/main/certificates/Anthropic_Intro_to_Claude_Cowork.pdf "Download certificate")
-
 &nbsp;
-
 * CompTIA Security+ ⏳
 * TryHackMe Security Analyst Level 1 (SAL1) ⏳
 
