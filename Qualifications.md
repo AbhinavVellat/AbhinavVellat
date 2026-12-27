@@ -13,7 +13,7 @@ QA Analyst (2 years)
 Master's Degree in Cyber Security <br>
 
 * [![Jain University JGI][Jain-shield]][Jain-url]
-Bachelors Degree in Game design and Developement
+Bachelors Degree in Game design and Development
 
 
 
@@ -45,11 +45,11 @@ Bachelors Degree in Game design and Developement
 [Claude-shield]: https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white
 [Claude-url]: https://www.anthropic.com/
 [Instagram-shield]: https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white
-[Instagram-url]: https://www.instagram.com/yourusername/
+[Instagram-url]: https://www.instagram.com/askv13/
 [Jain-shield]: https://img.shields.io/badge/Jain%20University%20JGI-003399?style=for-the-badge&logo=graduation-cap&logoColor=white
 [Jain-url]: https://www.jainuniversity.ac.in/
 [LinkedIn-shield]: https://img.shields.io/badge/LinkedIn-0072b1?style=for-the-badge&logo=linkedin&logoColor=white
-[LinkedIn-url]: https://www.linkedin.com/in/yourusername/
+[LinkedIn-url]: https://www.linkedin.com/in/abhinavskv/
 [Linux-shield]: https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black
 [Linux-url]: https://www.linux.org/
 [Loading-shield]: https://img.shields.io/badge/Will%20be%20updated%20soon...-grey?style=for-the-badge&logoColor=white
